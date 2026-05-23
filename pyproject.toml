@@ -1,0 +1,22 @@
+[project]
+name = "miot-explorer"
+version = "0.1.0"
+description = "Xiaomi MIoT-Spec-V2 设备规范查询工具"
+authors = []
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28",
+    "rich>=13.0",
+]
+
+[project.scripts]
+miot-explorer = "miot_explorer.cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["miot_explorer*"]
